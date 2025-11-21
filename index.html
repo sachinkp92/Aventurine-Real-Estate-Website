@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+          <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+             <!-- <li ><a href="leadership.html">Board of Directors</a></li> -->
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+        <!-- <div id="leadershipMenu" style="display: none">
+          <ul class="nested-submenu">
+            <li tabindex="0">About Our Founder</li>
+            <li tabindex="0">Chairman's Message</li>
+            <li tabindex="0">Board Of Directors</li>
+            <li tabindex="0">Leadership Team</li>
+          </ul>
+        </div> -->
+
+        <div id="whatWeDoMenu" style="display: none">
+          <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+
+        <!-- <div id="contactUsMenu" style="display: none">
+          <ul class="nested-submenu">
+            <li tabindex="0">Email Us</li>
+            <li tabindex="0">Call Us</li>
+            <li tabindex="0">Visit Us</li>
+          </ul>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- <video autoplay muted loop playsinline>
+            <source src="https://videos.pexels.com/video-files/9153407/9153407-sd_640_360_25fps.mp4" type="video/mp4">
+        </video> -->
+      <video autoplay muted loop id="background-video">
+        <source src="./Assets/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-content">
+        <h2>EXPERIENCE LUXURY</h2>
+        <p>Premium Real Estate at its Finest</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" data-aos="fade-up" data-aos-duration="1500">
+      <div class="about-container">
+        <div class="about-image">
+          <img
+            src="./Assets/Images/commercial-4.png"
+            alt="SOBHA - Premium Real Estate About"
+          />
+        </div>
+        <div class="about-content">
+          <h2>WHO WE ARE</h2>
+          <p>
+         Discovering your dream home should be an exciting and rewarding journey, not a stressful ordeal. At our company, we redefine the home-buying experience with end-to-end support, guiding you through every step—from discovery to closing—without ever leaving you stranded.
+Our mission is to transform real estate services by combining innovative technology, personalized guidance, and in-depth market insights. We empower clients to make confident decisions, ensuring every property transaction is seamless and truly memorable.
+Choose us for a journey marked by growth, innovation, and genuine care—where your dream home is more than a destination; it’s an experience.
+          </p>
+          <!-- <p>
+            Our reputation as one of the most dependable and respected developers, with an array of award-winning projects across India, stands as proof of our dedication. We have transformed skylines in Bangalore, shaped landmark spaces in Kerala, and extended our presence to Delhi – NCR, Chennai, Coimbatore, Mysore, Pune, and beyond.
+Aventurine Homes Pvt. Ltd. stands among the leading real estate developers in India – a name trusted for excellence, based in Bangalore since 1995.
+          </p> -->
+          <a class="btn btn-learn-more" href="philosophy.html">
+            LEARN MORE
+            <i
+              class="fas fa-chevron-right"
+              style="margin-left: 0.5rem; font-size: 0.75rem"
+            ></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner Slider Section -->
+    <section class="banner-slider" data-aos="fade-up" data-aos-duration="1500">
+      <div class="slider-container">
+        <div class="slider-track" id="sliderTrack">
+          <div class="slider-item">
+            <img
+              src="./Assets/Images/image.png"
+              alt="Premium Residential Property 1"
+            />
+            <div class="slider-info">
+              <h3>Luxury Apartments</h3>
+              <p>Experience world-class living spaces with premium amenities</p>
+            </div>
+          </div>
+          <div class="slider-item">
+            <img
+              src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=1400&h=600&fit=crop"
+              alt="Premium Residential Property 2"
+            />
+            <div class="slider-info">
+              <h3>Modern Living Spaces</h3>
+              <p>Designed with elegance and contemporary architecture</p>
+            </div>
+          </div>
+          <div class="slider-item">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&h=600&fit=crop"
+              alt="Premium Residential Property 3"
+            />
+            <div class="slider-info">
+              <h3>Prime Locations</h3>
+              <p>Strategic locations with seamless connectivity</p>
+            </div>
+          </div>
+          <div class="slider-item">
+            <img
+              src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1400&h=600&fit=crop"
+              alt="Premium Residential Property 4"
+            />
+            <div class="slider-info">
+              <h3>Investment Opportunities</h3>
+              <p>Unmatched returns on your real estate investments</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arrow Controls -->
+        <button
+          class="slider-arrow prev"
+          id="prevBtn"
+          aria-label="Previous slide"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-arrow next" id="nextBtn" aria-label="Next slide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Indicators (Dots) -->
+        <div class="slider-indicators" id="sliderIndicators"></div>
+      </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations" data-aos="fade-up" data-aos-duration="1500">
+      <div class="locations-container">
+        <div class="locations-header">
+          <h2>LOCATIONS</h2>
+          <p>
+            We handpick locations that offer seamless connectivity, unmatched
+            return on investments,<br />in a neighborhood that is truly
+            one-of-a-kind.
+          </p>
+        </div>
+
+        <div class="search-properties">
+          <select aria-label="Select city">
+            <option>Select City</option>
+            <option>Bangalore</option>
+            <option>Hyderabad</option>
+            <option>Delhi NCR</option>
+            <option>Chennai</option>
+            <option>Pune</option>
+          </select>
+          <select aria-label="Select project type">
+            <option>Select Project</option>
+            <option>Luxury Homes</option>
+            <option>Residential</option>
+            <option>Commercial</option>
+          </select>
+          <button aria-label="Search properties">SEARCH</button>
+        </div>
+
+        <div class="location-cards">
+          <div class="location-card">
+            <div class="location-card-image">
+              <img
+                src="./Assets/Images/1.png"
+                alt="SOBHA Properties in Hyderabad"
+              />
+            </div>
+            <h3>Hyderabad</h3>
+          </div>
+          <div class="location-card">
+            <div class="location-card-image">
+              <img
+                src="./Assets/Images/2.png"
+                alt="SOBHA Properties in Thiruvananthapuram"
+              />
+            </div>
+            <h3>Thiruvananthapuram</h3>
+          </div>
+          <div class="location-card">
+            <div class="location-card-image">
+              <img
+                src="./Assets/Images/3.jpeg"
+                alt="SOBHA Properties in Bangalore"
+              />
+            </div>
+            <h3>Bangalore</h3>
+          </div>
+        </div>
+
+        <div class="locations-btn-container" >
+          <a class="btn btn-all-locations" href="residential.html">ALL LOCATIONS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- More About SOBHA Section -->
+    <section class="more-about what-we-do" data-aos="fade-up" data-aos-duration="1500">
+      <div class="more-about-container">
+        <div class="more-about-header">
+          <h2>WHAT WE DO</h2>
+          <p>
+            Redefining living spaces and creating iconic landmarks through an
+            unswerving passion for quality and the philosophy of self-reliance.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-image what-we-do-image">
+              <img
+                src="Assets/Images/commercial-img.jpg"
+                alt="SOBHA Media Centre - News and Press Releases"
+              />
+            </div>
+            <p>COMMERCIAL</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image what-we-do-image">
+              <img
+                src="Assets/Images/contracting.jpg"
+                alt="SOBHA Privilege - Rewards Programme"
+              />
+            </div>
+            <p>CONTACTING</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image what-we-do-image">
+              <img
+                src="Assets/Images/manufacturing.jpg"
+                alt="SOBHA Blog - Real Estate Insights"
+              />
+            </div>
+            <p>MANUFACTURING</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More About SOBHA Section -->
+    <section class="more-about" data-aos="fade-up" data-aos-duration="1500">
+      <div class="more-about-container">
+        <div class="more-about-header">
+          <h2>MORE ABOUT AVENTURINE HOMES</h2>
+          <p>Builders in Bangalore - Real Estate Company in India</p>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=400&h=300&fit=crop"
+                alt="SOBHA Media Centre - News and Press Releases"
+              />
+            </div>
+            <h3>MEDIA CENTRE</h3>
+            <p>
+              A one touch source for news from the media lens. Get access to our
+              brand assets – newsletters, press kit, and more.
+            </p>
+            <a href="#" class="about-card-link"
+              >FIND OUT MORE <i class="fas fa-chevron-right"></i
+            ></a>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop"
+                alt="SOBHA Privilege - Rewards Programme"
+              />
+            </div>
+            <h3>SUSTAINABILITY</h3>
+            <p>
+              A one-of-a-kind rewards programme, AVENTURINE HOMES Privilege is feature
+              loaded. Welcome your friends and relatives to the AVENTURINE HOMES family and
+              get rewarded too.
+            </p>
+            <a href="#" class="about-card-link"
+              >FIND OUT MORE <i class="fas fa-chevron-right"></i
+            ></a>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image">
+              <img
+                src="Assets/Images/blog.jpg"
+                alt="SOBHA Blog - Real Estate Insights"
+              />
+            </div>
+            <h3>BLOG</h3>
+            <p>
+              Get latest insights from the construction sector and in-depth
+              views on real estate investment avenues, and more from our thought
+              leaders.
+            </p>
+            <a href="#" class="about-card-link"
+              >FIND OUT MORE <i class="fas fa-chevron-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+            <!-- <h4>CITIES</h4>
+            <ul>
+              <li><a href="#">Bangalore | Delhi NCR</a></li>
+              <li><a href="#">Mysuru | Hyderabad</a></li>
+              <li><a href="#">Chennai | Coimbatore</a></li>
+              <li><a href="#">Kozhikode | Thrissur</a></li>
+              <li><a href="#">Gift City Gujarat | Pune</a></li>
+              <li><a href="#">Thiruvananthapuram | Kochi</a></li>
+            </ul> -->
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+    <script src="script.js"></script>
+  </body>
+</html>

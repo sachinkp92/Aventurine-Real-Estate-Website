@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes - Showcase</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="philosophy.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+     <!-- Header -->
+    <header class="all-bg">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+           <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div id="whatWeDoMenu" style="display: none">
+             <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Hero Section -->
+   <section class="hero-bg showcase-bg">
+        <h2>SHOWCASE</h2>
+   </section>
+   
+
+<!-- Philosophy Section -->
+    <section class="category">
+        <div class="category-container">
+            <div class="category-tabs" id="categoryTabs">
+                <button class="category-tab active" data-tab="first-tab" onclick="switchPhilosophyTab('first-tab')">
+                    OUR JOURNEY
+                </button>
+                <!-- <button class="category-tab" data-tab="second-tab" onclick="switchPhilosophyTab('second-tab')">
+                     MUSEUM
+                </button> -->
+                <button class="category-tab" data-tab="third-tab" onclick="switchPhilosophyTab('third-tab')">
+                    AWARDS & HONOURS
+                </button>
+            </div>
+
+            <!-- Passion at Work Tab -->
+            <div class="category-item active" data-content="first-tab">
+                   <!-- Journey Section -->
+    <section class="journey-section">
+      <h1 class="journey-title"> OUR JOURNEY </h1>
+
+      <div class="slider-journey-container">
+        <button
+          class="slider-nav prev"
+          id="prevBtnJourney"
+          aria-label="Previous slide"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="slider-wrapper" id="sliderWrapper">
+          <!-- Slide 1 -->
+          <div class="slide">
+            <div class="slide-content">
+              <img
+                src="./Assets/Images/1.png"
+                alt="SOBHA Journey 1995"
+                class="slide-image"
+              />
+              <div class="slide-overlay"></div>
+              <div class="slide-year">1995</div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide">
+            <div class="slide-content">
+              <img
+                src="./Assets/Images/2.png"
+                alt="SOBHA Journey 2001"
+                class="slide-image"
+              />
+              <div class="slide-overlay"></div>
+              <div class="slide-year">2001</div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide">
+            <div class="slide-content">
+              <img
+                src="./Assets/Images/3.jpeg"
+                alt="SOBHA Journey 2003"
+                class="slide-image"
+              />
+              <div class="slide-overlay"></div>
+              <div class="slide-year">2003</div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="slide">
+            <div class="slide-content">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
+                alt="SOBHA Journey 2004"
+                class="slide-image"
+              />
+              <div class="slide-overlay"></div>
+              <div class="slide-year">2004</div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="slider-nav next" id="nextBtnJourney" aria-label="Next slide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="milestone-text">
+        <p>AVENTURINE Training Academy established</p>
+      </div>
+    </section>
+            </div>
+
+            <!-- The SOBHA Way Tab -->
+            <!-- <div class="category-item" data-content="second-tab">
+                <div class="journey-section">
+                    <h1 class="journey-title">MUSEUM</h1>
+                    <div class="category-text">
+                        <h4>How your home works</h4>
+                        <p >At AVENTURINE, we design each home with a lot of thought. A considerable time is spent on thinking about the lives that our customers are going to lead, their safety, their happiness and the impact on the society and environment. Over the course of last two decades, we have focused on cutting-edge technologies and processes. Our philosophy is to provide an enriching lifestyle in a beautiful yet highly functional AVENTURINE home. We have come up with an experience centre – AVENTURINE Museum. This Museum showcases step-by-step process of building a home, explaining the work that goes behind the scene.</p>
+                    </div>
+                    <div class="category-text">
+                        <h4>The ‘Back-end’ Experience</h4>
+                        <p >As one enters the Museum, one can see 9 bays. The first 3 bays give a deeper insight into the AVENTURINE way of doing things. Amongst AVENTURINE’s many strengths, the key remains its backward integration model. AVENTURINE’s in-house capabilities of conceptulisation to completion, makes it a truly revolutionary organisation. The bays here highlight AVENTURINE’s ability to produce concrete products, metal and glazing work and superb interiors of your dream home. The communication tools and the bays are designed to help the visitors glean the entire story easily and quickly.</p>
+                        <img src="./Assets/Images/showcase.jpg"/>
+                    </div>
+                                        <div class="category-text">
+                        <h4>The ‘How your home works’ Experience</h4>
+                        <p >The Museum was conceived to inform the customers of the single-minded thought that went into crafting each AVENTURINE home. The idea was to create bays around some key processes and spaces that are traditionally considered as ‘problem areas’, such as the bathroom and the kitchen. Through these, we explain the methodology adopted by AVENTURINE for homes that give a superior experience. Each bay is segregated into the most logical and an easy-to-digest format; from start to finish, from homes to basements.</p>
+                        <img src="./Assets/Images/commercial-img.jpg"/>
+                    </div>
+
+              <div class="category-text">
+                        <p >AVENTURINE also offers a wide range of home interiors, which include wardrobes and kitchens. Customers can consult a AVENTURINE Interiors expert for interiors that last long.
+
+Trust between a buyer and a developer is paramount. At                         <p >AVENTURINE also offers a wide range of home interiors, which include wardrobes and kitchens. Customers can consult a AVENTURINE Interiors expert for interiors that last long., this trust is visible through its large base of happy and satisfied customers.</p>
+                    </div>
+
+                </div>
+            </div> -->
+
+            <!-- Vision & Mission Tab -->
+            <div class="category-item" data-content="third-tab">
+               <div class="journey-section">
+                        <h1 class="journey-title">AWARDS & HONOURS</h1>
+                        <div class="category-text">
+                            <p>Incepted in 1995 to bring global standards in construction to India, AVENTURINE has received multiple accolades over the years for world-class quality and timely delivery – a result of its innovative, industry-first backward integration model. While AVENTURINE was chosen as Real Estate Developer of the Year (Residential) at Times Real Estate Conclave & Awards 2025, it won the Golden Peacock Award for Corporate Social Responsibility 2024 (National) – a highly prestigious recognition in the field of CSR. Listed below are some of the 251+ awards bestowed by distinguished institutions over three</p>
+                        </div>
+                         <div class="mesuem-card-wrap">
+                        <div class="mesuem-card">
+                            <img src="./Assets/Images/award1.webp"/>
+                            <h4>The Economic Times Award</h4>
+                            <p>BEST RESIDENTIAL PROJECT DEVELOPER (NATIONAL)</p>
+                        </div>
+                        <div class="mesuem-card">
+                            <img src="./Assets/Images/award2.webp"/>
+                                  <h4>Golden Peacock Award</h4>
+                            <p>CORPORATE SOCIAL RESPONSIBILITY</p>
+                        </div>
+                        <div class="mesuem-card">
+                            <img src="./Assets/Images/award3.webp"/>
+                                <h4>The Times of India Award</h4>
+                            <p>REAL ESTATE DEVELOPER OF THE YEAR - RESIDENTIAL</p>
+                        </div>
+                    </div>
+               </div>
+                   <!-- Main Content -->
+    <main class="main-content">
+      <div class="content-container">
+        <!-- Accordion Section -->
+        <div class="accordion-container" id="accordionContainer">
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2025</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE Altus is a premium residential project that exemplifies
+                  sustainable development and environmental consciousness. Our
+                  commitment to environmental compliance ensures that all
+                  construction activities meet and exceed regulatory standards.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Environmental Clearance Report - Q4 2024
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.4 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Air Quality Monitoring Report - 2024
+                      </div>
+                      <div class="download-meta">
+                        PDF • 1.8 MB • Updated: Nov 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Water Management Compliance Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 3.1 MB • Updated: Oct 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2024</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE City Gurgaon represents our flagship integrated township
+                  project, where environmental stewardship is at the core of our
+                  development philosophy. We maintain rigorous monitoring and
+                  reporting of all environmental parameters.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Environmental Impact Assessment - 2024
+                      </div>
+                      <div class="download-meta">
+                        PDF • 4.2 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Green Building Certification Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.7 MB • Updated: Nov 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2023</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE Ridge embodies luxury living with minimal environmental
+                  impact. Our comprehensive compliance reports demonstrate our
+                  commitment to sustainable construction practices and
+                  environmental protection.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Quarterly Environmental Compliance Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.9 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Noise Pollution Control Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 1.5 MB • Updated: Nov 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2022</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE Aranya showcases our commitment to creating eco-friendly
+                  residential spaces. All environmental compliance documents are
+                  regularly updated to reflect our ongoing commitment to
+                  sustainability.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Environmental Clearance Certificate
+                      </div>
+                      <div class="download-meta">
+                        PDF • 1.9 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Waste Management Compliance Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.2 MB • Updated: Oct 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2021</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE One Mall represents commercial excellence with
+                  environmental responsibility. Our compliance reports
+                  demonstrate adherence to the highest environmental standards
+                  in commercial construction.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Commercial Building Environmental Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 3.5 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Energy Efficiency Compliance Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.1 MB • Updated: Nov 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div
+              class="accordion-header"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <h3 class="accordion-title">2020</h3>
+              <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p>
+                  AVENTURINE Oaskshire combines luxury living with environmental
+                  consciousness. Our environmental compliance documentation
+                  reflects our dedication to sustainable development practices.
+                </p>
+                <div class="download-links">
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Annual Environmental Compliance Report
+                      </div>
+                      <div class="download-meta">
+                        PDF • 2.8 MB • Updated: Dec 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                  <a href="#" class="download-link">
+                    <i class="fas fa-file-pdf download-icon"></i>
+                    <div class="download-info">
+                      <div class="download-title">
+                        Biodiversity Impact Assessment
+                      </div>
+                      <div class="download-meta">
+                        PDF • 1.6 MB • Updated: Oct 2024
+                      </div>
+                    </div>
+                    <i
+                      class="fas fa-download"
+                      style="color: var(--color-text-muted)"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+           </main>
+            </div>
+        </div>
+    </section>
+
+   
+      <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="philosophy.js"></script>
+    <script src="journey-slider.js"></script>
+    <script src="according.js"></script>
+  </body>
+</html>

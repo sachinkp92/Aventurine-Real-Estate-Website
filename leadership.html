@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes - Leadership</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="philosophy.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="all-bg">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+           <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div id="whatWeDoMenu" style="display: none">
+             <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Hero Section -->
+   <section class="hero-bg leadership-bg">
+        <h2>LEADERSHIP</h2>
+   </section>
+   
+
+
+    <!-- Sticky Tab Navigation -->
+    <div class="philosophy-tabs-sticky">
+      <div class="philosophy-tabs-container" id="philosophyTabs">
+        <button
+          class="philosophy-tab active"
+          data-tab="passion"
+          onclick="scrollToSection('passion-section')"
+        >
+          ABOUT OUR FOUNDER
+        </button>
+        <button
+          class="philosophy-tab"
+          data-tab="sobha-way"
+          onclick="scrollToSection('sobha-way-section')"
+        >
+          
+CHAIRMAN’S MESSAGE
+        </button>
+        <button
+          class="philosophy-tab"
+          data-tab="vision"
+          onclick="scrollToSection('vision-section')"
+        >
+          OUR LEADERSHIP
+        </button>
+      </div>
+    </div>
+
+    <!-- Philosophy Section - All Content Visible -->
+    <section class="philosophy">
+      <div class="philosophy-container">
+        <!-- Passion at Work -->
+        <div class="philosophy-item" id="passion-section">
+          <div class="philosophy-text">
+            <h4>ABOUT OUR FOUNDER</h4>
+            <p>
+           When you believe in the power of ambition, endless possibilities unfold. The story of our founder is one of perseverance, inspiration, and an uncompromising pursuit of excellence — qualities that transformed humble beginnings into a legacy of trust and success. Guided by vision and resilience, he built his career from the ground up, mastering design, precision, and craftsmanship along the way. His journey stands as a testament to what passion and purpose can achieve.
+What began as a small interior design practice soon evolved into a global enterprise admired for its integrity, artistry, and commitment to quality. Each milestone reached became a foundation for the next — leading to the birth of Aventurine Homes, a brand synonymous with refined luxury and architectural brilliance. Over the years, the company has set benchmarks in real estate through its dedication to innovation, world-class standards, and customer satisfaction.
+            </p>
+            <p>Under visionary leadership, Aventurine Homes continues to push boundaries and inspire excellence. The legacy of its founder lives on through every creation — built on values of trust, quality, and craftsmanship that shape not just structures, but experiences that endure.</p>
+            <h5>MR. PNC MENON | CHAIRMAN EMERITUS</h5>
+            <!-- <p>Over 40 years ago, Mr Menon had decided to will half of his wealth to charity. He established Sri Kurumba Educational and Charitable Trust to help the less privileged – with impactful initiatives in food, education, healthcare, housing, senior care, women empowerment, and more. A few other causes that he has championed include committing ₹1000 crore for Ahmedabad’s Sabarmati Riverfront Development, and donating AED 50 million towards ‘One Billion Meals Endowment’ in the UAE.</p> -->
+          </div>
+              <div class="philosophy-image leader-images">
+            <img
+              src="./Assets/Images/leader-img.jpg"
+              alt="SOBHA Passion at Work - Infosys Building Bangalore"
+            />
+          </div>
+        </div>
+
+        <div class="philosophy-divider"></div>
+
+        <!-- The SOBHA Way -->
+        <div class="philosophy-item" id="sobha-way-section">
+
+          <div class="philosophy-text">
+            <h4 >MESSAGE FROM OUR CHAIRMAN</h4>
+            <p>
+            Neha Singh represents innovation, commitment, and forward-thinking leadership in Indian real estate. Educated as a Civil Engineer at Purdue University, USA, and shaped by a global perspective, his professional journey has been defined by excellence and strategic insight. Since becoming part of Aventurine Homes in its formative years, he has played a central role in shaping the company’s growth vision and operational philosophy. His rise to the position of Chairman reflects his unwavering dedication to building a future-ready, customer-focused organization.
+Under his stewardship, Aventurine Homes has expanded its footprint across new markets and diversified its portfolio while maintaining a steadfast focus on quality and reliability. Guided by precision and innovation, he has fostered a culture of accountability and improvement, introducing advanced project management systems, transparent processes, and customer engagement frameworks that strengthen trust and efficiency.
+            </p>
+            <p>
+             Through decades of visionary leadership, Mr. Menon has positioned Aventurine Homes among the most respected names in the industry, recognized for its emphasis on quality, transparency, and enduring value creation. His belief in sustainable growth and social responsibility continues to drive the brand’s journey toward redefining the standards of modern real estate.
+            </p>
+            
+            <h5>NEHA SINGH| CHAIRMAN</h5>
+          </div>
+                    <div class="philosophy-image leader-images">
+            <img
+              src="./Assets/Images/leader-1.jpg"
+              alt="SOBHA Way - Construction Excellence"
+            />
+          </div>
+        </div>
+
+        <div class="philosophy-divider"></div>
+
+        <!-- Vision & Mission -->
+        <div class="leadership-item" id="vision-section">
+          <div class="philosophy-text">
+            <h4 class="text-alignment">OUR LEADERSHIP</h4>
+            <div class="leadership-card-wrap">
+                <div class="leadership-card">
+                    <img src="./Assets/Images/leader-2.jpg"/>
+                    <h5>PALLAVI SINGH</h5>
+                    <p>Chairman</p>
+                </div>
+                <div class="leadership-card">
+                    <img src="./Assets/Images/leader-3.jpg"/>
+                 <h5>MR. JAGADISH NANGINENI</h5>
+                    <p>Chairman</p>
+                </div>
+                <div class="leadership-card">
+                    <img src="./Assets/Images/leader-4.jpg"/>
+                    <h5>MR. JAGADISH NANGINENI</h5>
+                    <p>Chairman</p>
+                </div>
+                <div class="leadership-card">
+                    <img src="./Assets/Images/leader-5.jpg"/>
+                 <h5>MR. JAGADISH NANGINENI</h5>
+                    <p>Chairman</p>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+          <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="philosophy.js"></script>
+  </body>
+</html>

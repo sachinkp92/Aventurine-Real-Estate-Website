@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes - Contracting</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="philosophy.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+     <!-- Header -->
+    <header class="all-bg">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+           <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div id="whatWeDoMenu" style="display: none">
+             <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Hero Section -->
+   <section class="hero-bg showcase-bg">
+        <h2>CONTRACTING</h2>
+   </section>
+   
+
+<!-- Philosophy Section -->
+    <section class="category">
+        <div class="category-container">
+            <div class="category-tabs" id="categoryTabs">
+                <button class="category-tab active" data-tab="first-tab" onclick="switchPhilosophyTab('first-tab')">
+                    BUSINESS SERVICES
+                </button>
+                <button class="category-tab" data-tab="second-tab" onclick="switchPhilosophyTab('second-tab')">PORTFOLIO
+                </button>
+                <button class="category-tab" data-tab="third-tab" onclick="switchPhilosophyTab('third-tab')">
+                    CLIENT TESTIMONIAL
+                </button>
+            </div>
+
+            <!-- Passion at Work Tab -->
+            <div class="category-item active" data-content="first-tab">
+                   <!-- Journey Section -->
+    <section class="journey-section">
+      <h1 class="journey-title">BUSINESS SERVICES</h1>
+      <div class="category-text text-alignment">
+          <p>Incepted in 1995 to bring global standards in construction to India, SOBHA has received multiple accolades over the years for world-class quality and timely delivery – a result of its innovative, industry-first backward integration model. While SOBHA was chosen as Real Estate Developer of the Year (Residential) at Times Real Estate Conclave & Awards 2025, it won the Golden Peacock Award for Corporate Social Responsibility 2024 (National) – a highly prestigious recognition in the field of CSR. Listed below are some of the 251+ awards bestowed by distinguished institutions over three</p>
+      </div>
+      <div class="bussiness-service-card-wrap">
+        <div class="bussiness-service-card">
+          <img src="./Assets/Images/image-2.jpg"/>
+          <p>DESIGN & ARCHITECTURE</p>
+        </div>
+        <div class="bussiness-service-card">
+          <img src="./Assets/Images/image.png"/>
+          <p>CIVIL - STRUCTURAL & FINISHES</p>
+        </div>
+        <div class="bussiness-service-card">
+          <img src="./Assets/Images/image-2.jpg"/>
+          <p>INTERIORS</p>
+        </div>
+        <div class="bussiness-service-card">
+          <img src="./Assets/Images/image-2.jpg"/>
+          <p>LANDSCAPE</p>
+        </div>
+      </div>
+    </section>
+            </div>
+
+            <!-- The SOBHA Way Tab -->
+            <div class="category-item" data-content="second-tab">
+                <div class="journey-section">
+                    <h1 class="journey-title">PORTFOLIO</h1>
+                    <div class="category-text text-alignment">
+          <p> We construct corporate offices that fabricate a coherent atmosphere of growth and synergy. Being the preferred builders of the IT giant, Infosys, we build structures that reflect the core values of a company. Our own self-built office bears testimony to our ethos of quality, transparency and integrity. We have also assisted several companies in their mission to go green by extending our capabilities to construct avant-garde eco-friendly buildings. A case in point is the Bayer's eco-commercial building in Greater Noida, which serves as a model of a sustainable, climate-friendly building solution.</p>
+      </div>
+                  <div class="portfolio-card-wrap">
+                    <div class="portfolio-card">
+                        <img src="./Assets/Images/image-2.jpg"/>
+                    <p>Infosys</p>
+                    <p>Bengaluru</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="./Assets/Images/image-2.jpg"/>
+                    <p>HCL</p>
+                    <p>Bengaluru</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="./Assets/Images/image-2.jpg"/>
+                    <p>Biocon</p>
+                    <p>Bengaluru</p>
+                    </div>
+                    <div class="portfolio-card">
+                        <img src="./Assets/Images/image-2.jpg"/>
+                    <p>Bayer</p>
+                    <p>Delhi</p>
+                    </div>
+                  </div>
+                    
+                </div>
+            </div>
+
+            <!-- Vision & Mission Tab -->
+            <div class="category-item" data-content="third-tab">
+               <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="testimonials-container">
+        <h1 class="testimonials-title">CLIENT TESTIMONIAL</h1>
+
+        <div class="testimonial-slider">
+          <button
+            class="testimonial-nav prev"
+            id="prevBtn"
+            aria-label="Previous testimonial"
+          >
+            <i class="fas fa-chevron-left"></i>
+          </button>
+
+          <div class="testimonial-wrapper">
+            <div class="testimonial-track" id="testimonialTrack">
+              <!-- Testimonial 1 -->
+              <div class="testimonial-slide active" data-index="0">
+                <div class="client-image-wrapper">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+                    alt="Mr. N.S. Raghavan"
+                    class="client-image"
+                  />
+                </div>
+                <h3 class="client-name">MR. N.S. RAGHAVAN</h3>
+                <p class="client-title">Chairman, Nadathur Estates Pvt. Ltd</p>
+                <div class="testimonial-text">
+                  <p>
+                    What we liked and appreciated in the renovation (interiors
+                    and finishing works) of SOBHA Opal project is the
+                    commendable mindset of SOBHA's staff to stick to
+                    high-quality standards and finishes in spite of tough
+                    timeline pressures. This is indeed creditable in an
+                    industry, which is plagued by poor quality standards and
+                    finishes.
+                  </p>
+                  <button class="read-more-btn">READ MORE</button>
+                </div>
+              </div>
+
+              <!-- Testimonial 2 -->
+              <div class="testimonial-slide" data-index="1">
+                <div class="client-image-wrapper">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop"
+                    alt="Mrs. Priya Sharma"
+                    class="client-image"
+                  />
+                </div>
+                <h3 class="client-name">MRS. PRIYA SHARMA</h3>
+                <p class="client-title">Homeowner, SOBHA City Gurgaon</p>
+                <div class="testimonial-text">
+                  <p>
+                    Choosing SOBHA for our dream home was the best decision we
+                    made. The attention to detail, quality of construction, and
+                    timely delivery exceeded our expectations. The team was
+                    professional and responsive throughout the entire process.
+                    We are extremely happy with our beautiful home.
+                  </p>
+                  <button class="read-more-btn">READ MORE</button>
+                </div>
+              </div>
+
+              <!-- Testimonial 3 -->
+              <div class="testimonial-slide" data-index="2">
+                <div class="client-image-wrapper">
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop"
+                    alt="Mr. Rajesh Kumar"
+                    class="client-image"
+                  />
+                </div>
+                <h3 class="client-name">MR. RAJESH KUMAR</h3>
+                <p class="client-title">CEO, Tech Solutions India</p>
+                <div class="testimonial-text">
+                  <p>
+                    SOBHA's commitment to excellence is evident in every aspect
+                    of their work. From the initial consultation to the final
+                    handover, their professionalism and dedication to quality
+                    were outstanding. The amenities and community features are
+                    world-class. Highly recommended for anyone looking for
+                    premium real estate.
+                  </p>
+                  <button class="read-more-btn">READ MORE</button>
+                </div>
+              </div>
+
+              <!-- Testimonial 4 -->
+              <div class="testimonial-slide" data-index="3">
+                <div class="client-image-wrapper">
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop"
+                    alt="Ms. Anjali Mehta"
+                    class="client-image"
+                  />
+                </div>
+                <h3 class="client-name">MS. ANJALI MEHTA</h3>
+                <p class="client-title">Interior Designer, Design Studio</p>
+                <div class="testimonial-text">
+                  <p>
+                    As an interior designer, I appreciate fine craftsmanship and
+                    attention to detail. SOBHA delivers both in abundance. The
+                    quality of materials, finishing, and overall construction is
+                    exceptional. Their passion for creating beautiful living
+                    spaces is truly inspiring. I'm proud to call SOBHA my home.
+                  </p>
+                  <button class="read-more-btn">READ MORE</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="testimonial-nav next"
+            id="nextBtn"
+            aria-label="Next testimonial"
+          >
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Dots Indicator -->
+        <div class="testimonial-dots" id="dotsContainer"></div>
+      </div>
+    </section>
+            </div>
+        </div>
+    </section>
+
+   
+
+          <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="philosophy.js"></script>
+    <script src="journey-slider.js"></script>
+    <script src="according.js"></script>
+    <script src="testimonials.js"></script>
+  </body>
+</html>

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes - Contact Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="philosophy.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <!-- Header -->
+    <header class="all-bg">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+           <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div id="whatWeDoMenu" style="display: none">
+             <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Hero Section -->
+   <!-- <section class="hero-bg contact-bg">
+        <h2>CONTACT US</h2>
+   </section>
+    -->
+
+
+  <!-- Disclaimer Section -->
+    <section class="disclaimer">
+        <div class="disclaimer-container">
+            <!-- Header -->
+            <div class="disclaimer-header">
+                <h1 class="disclaimer-title">Disclaimer</h1>
+                <p class="disclaimer-date">Last Updated: December 2025</p>
+            </div>
+
+            <!-- Warning Box -->
+            <div class="disclaimer-warning">
+                <i class="fas fa-exclamation-triangle warning-icon"></i>
+                <div class="warning-content">
+                    <h3>Important Disclaimer</h3>
+                    <p>Please read this disclaimer carefully before using AVENTURINE's website, mobile applications, and services. By accessing and using our digital properties, you acknowledge that you have read, understood, and agree to be bound by all provisions of this disclaimer.</p>
+                </div>
+            </div>
+
+            <!-- Section 1: General Disclaimer -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-info-circle"></i> General Disclaimer
+                </h2>
+                <div class="disclaimer-content">
+                    <p>The information, content, and materials provided on www.aventurinehomes.com, mobile applications, and all related digital platforms (collectively, "Website") are provided on an "as-is" and "as-available" basis without warranties of any kind, either express or implied.</p>
+                    <p>AVENTURINE Limited ("AVENTURINE," "we," "us," or "our") makes no representations or warranties regarding:</p>
+                    <ul>
+                        <li>The accuracy, completeness, or reliability of any information on the Website</li>
+                        <li>The suitability of content for any particular purpose</li>
+                        <li>The uninterrupted or error-free operation of the Website</li>
+                        <li>The absence of viruses, malware, or other harmful components</li>
+                        <li>The results obtained from using any information or services</li>
+                    </ul>
+                    <div class="info-box">
+                        <p><strong>Important:</strong> We do not warrant that the Website will be compatible with your specific device or that errors will be corrected.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Real Estate Disclaimer -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-building"></i> Real Estate & Property Disclaimer
+                </h2>
+                <div class="disclaimer-content">
+                    <p>AVENTURINE provides information regarding properties, projects, and real estate opportunities for general informational purposes only. The following disclaimers apply specifically to property-related information:</p>
+                    <ul>
+                        <li><strong>Property Details:</strong> All property descriptions, specifications, amenities, and features are subject to change. Please verify all information directly with SOBHA before making any decisions.</li>
+                        <li><strong>Prices & Offers:</strong> Property prices, discounts, payment plans, and promotional offers are subject to change without notice and are valid only for specified periods.</li>
+                        <li><strong>Photographs & Videos:</strong> Images, floor plans, renderings, and videos are representations only and may not reflect actual site conditions or final construction.</li>
+                        <li><strong>Regulatory Approvals:</strong> AVENTURINE projects are subject to obtaining all necessary regulatory approvals and clearances from relevant authorities.</li>
+                        <li><strong>Possession & Delivery:</strong> Possession dates are subject to the terms and conditions of the purchase agreement and completion of construction.</li>
+                        <li><strong>Availability:</strong> Properties displayed on our Website may be sold or unavailable at the time of your inquiry.</li>
+                    </ul>
+                    <div class="warning-box">
+                        <p><strong>Important RERA Notice:</strong> This website contains promotions and information subject to Real Estate (Regulation and Development) Act, 2016 (RERA). For detailed project information, please visit the respective RERA website: <br><br>
+                        • Bangalore: rera.karnataka.gov.in<br>
+                        • Hyderabad: rera.telangana.gov.in<br>
+                        • Chennai: rera.tnreg.in<br>
+                        • Delhi NCR: rera.haryana.gov.in</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Financial Information -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-calculator"></i> Financial & Investment Disclaimer
+                </h2>
+                <div class="disclaimer-content">
+                    <p>Any financial information, projections, return expectations, or investment advice provided on our Website is for informational purposes only and should NOT be considered as financial advisory services.</p>
+                    <ul>
+                        <li><strong>Not Investment Advice:</strong> Information regarding property investment potential, expected returns, or market analysis does not constitute investment advice.</li>
+                        <li><strong>Consult Professionals:</strong> Before making any real estate investment decision, consult qualified financial advisors, legal experts, and tax professionals.</li>
+                        <li><strong>Market Risk:</strong> Real estate investment involves inherent risks, and past performance does not guarantee future results.</li>
+                        <li><strong>Loans & Financing:</strong> Information about home loans and financing options is general in nature. Actual loan terms, interest rates, and eligibility depend on individual circumstances and lender policies.</li>
+                        <li><strong>No Guarantee of Returns:</strong> AVENTURINE makes no guarantee regarding property appreciation, rental yields, or investment returns.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Section 4: Third Party Content -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-link"></i> Third Party Links & Content
+                </h2>
+                <div class="disclaimer-content">
+                    <p>Our Website may contain links to third-party websites, services, and content that are beyond our control. AVENTURINE disclaims responsibility for:</p>
+                    <ul>
+                        <li>The accuracy, completeness, or reliability of third-party content</li>
+                        <li>Any issues arising from accessing external websites or services</li>
+                        <li>Third-party privacy practices or terms of service</li>
+                        <li>Any transactions or agreements made with third parties</li>
+                        <li>Viruses, malware, or security threats from linked sites</li>
+                    </ul>
+                    <div class="info-box">
+                        <p><strong>Note:</strong> Inclusion of external links does not imply endorsement or verification by AVENTURINE. Use third-party services at your own risk.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 5: Limitation of Liability -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-shield"></i> Limitation of Liability
+                </h2>
+                <div class="disclaimer-content">
+                    <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, AVENTURINE SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES ARISING FROM:</p>
+                    <ul>
+                        <li>Your use or inability to use the Website or services</li>
+                        <li>Any errors, omissions, or inaccuracies in Website content</li>
+                        <li>Loss of data, business interruption, or profit</li>
+                        <li>Unauthorized access or alteration of your information</li>
+                        <li>Third-party interference or hacking</li>
+                        <li>Any reliance on Website information or recommendations</li>
+                    </ul>
+                    <p>AVENTURINE's total liability for any claims arising from this Website shall not exceed the fees paid by you to AVENTURINE, if any.</p>
+                </div>
+            </div>
+
+            <!-- Section 6: User Responsibilities -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-user"></i> User Responsibilities
+                </h2>
+                <div class="disclaimer-content">
+                    <p>By using our Website, you agree to:</p>
+                    <ul>
+                        <li>Use the Website only for lawful purposes and in compliance with all applicable laws</li>
+                        <li>Provide accurate, complete, and truthful information in all forms and registrations</li>
+                        <li>Not engage in any illegal, fraudulent, or abusive activities</li>
+                        <li>Respect intellectual property rights and not reproduce or distribute content without permission</li>
+                        <li>Maintain the confidentiality of your login credentials</li>
+                        <li>Notify AVENTURINE immediately of any unauthorized access or security breaches</li>
+                        <li>Accept full responsibility for any consequences arising from your use of the Website</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Section 7: Intellectual Property -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-copyright"></i> Intellectual Property Rights
+                </h2>
+                <div class="disclaimer-content">
+                    <p>All content on our Website, including text, images, graphics, logos, videos, and designs, are the exclusive property of AVENTURINE Limited or our licensors and are protected by copyright, trademark, and other intellectual property laws.</p>
+                    <ul>
+                        <li><strong>Limited License:</strong> You are granted a limited, non-exclusive license to view and download content for personal, non-commercial use only.</li>
+                        <li><strong>Prohibited Activities:</strong> You may not reproduce, modify, distribute, transmit, or create derivative works from any Website content without express written permission.</li>
+                        <li><strong>Trademarks:</strong> All AVENTURINE logos, trademarks, and brand names are proprietary and cannot be used without authorization.</li>
+                        <li><strong>Third-Party Content:</strong> Some content may be subject to third-party licenses or usage restrictions.</li>
+                    </ul>
+                    <div class="compliance-box">
+                        <p><strong>Copyright Notice:</strong> © 2025 AVENTURINE Limited. All rights reserved. Unauthorized use or reproduction is prohibited.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 8: Indemnification -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-handshake"></i> Indemnification
+                </h2>
+                <div class="disclaimer-content">
+                    <p>You agree to indemnify, defend, and hold harmless AVENTURINE, its officers, directors, employees, and agents from any claims, damages, liabilities, costs, and expenses (including legal fees) arising from:</p>
+                    <ul>
+                        <li>Your use of the Website or services</li>
+                        <li>Your violation of this disclaimer or any applicable laws</li>
+                        <li>Your infringement of any third-party intellectual property rights</li>
+                        <li>Any content or information you submit or transmit</li>
+                        <li>Any unauthorized access to your account or credentials</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Section 9: Severability & Modification -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-edit"></i> Modification & Severability
+                </h2>
+                <div class="disclaimer-content">
+                    <p><strong>Modifications:</strong> AVENTURINE reserves the right to modify this disclaimer at any time without prior notice. Changes are effective immediately upon posting to the Website. Your continued use constitutes acceptance of modifications.</p>
+                    <p><strong>Severability:</strong> If any provision of this disclaimer is found to be invalid or unenforceable, the remaining provisions remain in full force and effect.</p>
+                    <p><strong>Website Access:</strong> AVENTURINE reserves the right to suspend or terminate Website access for violations of this disclaimer or applicable laws.</p>
+                </div>
+            </div>
+
+            <!-- Section 10: Governing Law & Jurisdiction -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-gavel"></i> Governing Law & Jurisdiction
+                </h2>
+                <div class="disclaimer-content">
+                    <p>This disclaimer is governed by and construed in accordance with the laws of India, specifically the laws of Karnataka (or the jurisdiction where the relevant AVENTURINE project is located), without regard to conflict of law principles.</p>
+                    <p>You agree to submit to the exclusive jurisdiction of the courts located in Bangalore, Karnataka, India for resolution of any disputes arising from this disclaimer or use of the Website.</p>
+                    <p><strong>Dispute Resolution:</strong> Before initiating legal proceedings, parties agree to attempt resolution through mutual discussion and negotiation in good faith.</p>
+                    <div class="info-box">
+                        <p><strong>Note:</strong> For disputes concerning real estate projects, AVENTURINE Regulatory Authority (RERA) provisions and procedures shall apply as per applicable state laws.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 11: Contact Information -->
+            <div class="disclaimer-section">
+                <h2 class="section-title">
+                    <i class="fas fa-envelope"></i> Contact Information
+                </h2>
+                <div class="disclaimer-content">
+                    <p>If you have questions, concerns, or wish to report a violation of this disclaimer, please contact:</p>
+                    <p>
+                        <strong>SOBHA Limited</strong><br>
+                        Compliance & Legal Department<br>
+                        Email: <a href="mailto:compliance@aventurine.com" style="color: var(--color-primary);">compliance@aventurine.com</a><br>
+                        Phone: <a href="tel:08046464500" style="color: var(--color-primary);">080-4646-4500</a><br>
+                        Address: Corporate Office, Bangalore, Karnataka, India<br>
+                        CIN: L45201KA1995PLC018475
+                    </p>
+                    <p>We will address your concerns promptly and provide appropriate guidance regarding Website use and AVENTURINE services.</p>
+                </div>
+            </div>
+
+            <!-- Final Notice -->
+            <div class="disclaimer-section">
+                <div class="warning-box">
+                    <p><strong>Final Notice:</strong> This disclaimer constitutes the entire agreement between you and AVENTURINE regarding Website use and the provision of services. If you do not agree with any provision of this disclaimer, please discontinue use of the Website immediately. Continued use signifies your acceptance of all terms and conditions stated herein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+          <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="philosophy.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>

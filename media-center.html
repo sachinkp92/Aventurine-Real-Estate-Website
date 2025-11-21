@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aventurine - Premium Real Estate Developer in India"
+    />
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <title>Aventurine Homes - Media Center</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="philosophy.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+     <!-- Header -->
+    <header class="all-bg">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <!-- <i class="fas fa-bars"></i> -->
+        <!-- <i class="fa-solid fa-bars-staggered"></i> -->
+        <i class="ri-menu-4-line"></i>
+      </button>
+      <div class="logo" role="img" aria-label="SOBHA"><a href="index.html"><img src="./Assets/Images/company-logo.png"/></a>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div
+      class="sidebar"
+      id="sidebar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="sidebar-content">
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHO WE ARE</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whoWeAre')"
+            >
+              <span class="menu-title">WHO WE ARE →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">WHAT WE DO</h3> -->
+          <ul class="submenu">
+            <li
+              class="menu-item has-submenu"
+              tabindex="0"
+              role="button"
+              aria-expanded="false"
+              onclick="openNestedMenu(event, 'whatWeDo')"
+            >
+              <span class="menu-title">WHAT WE DO →</span>
+              <!-- <span class="arrow">→</span> -->
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">CONTACT US</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="contact.html" class="menu-title">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-section">
+          <!-- <h3 class="menu-title">BLOG</h3> -->
+          <ul class="submenu">
+            <li class="menu-item has-submenu">
+              <a href="blog.html" class="menu-title">BLOG</a>
+            </li>
+        </div>
+
+        <div class="additional-menu">
+          <h3 class="menu-title">ADDITIONAL</h3>
+          <ul class="submenu">
+            <li>
+              <a href="careers.html" class="menu-item-text">CAREERS</a>
+            </li>
+            <li>
+              <a href="media-center.html" class="menu-item-text">MEDIA CENTRE</a>
+            </li>
+            <li>
+              <a href="sustainability.html" class="menu-item-text">SUSTAINABILITY</a>
+            </li>
+            <!-- <li tabindex="0">CAREERS</li>
+            <li tabindex="0">MEDIA CENTRE</li>
+            <li tabindex="0">SUSTAINABILITY</li> -->
+            <!-- <li tabindex="0">INVESTOR RELATIONS</li>
+            <li tabindex="0">SOBHA PRIVILEGE</li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Nested Menu Panel (2nd Layer Sidebar) -->
+    <div
+      class="nested-panel"
+      id="nestedPanel"
+      role="navigation"
+      aria-label="Submenu"
+    >
+      <div class="nested-panel-header">
+        <button
+          class="nested-panel-back"
+          onclick="closeNestedMenu()"
+          aria-label="Go back"
+        >
+          <i class="fas fa-chevron-left"></i> BACK
+        </button>
+      </div>
+      <div class="nested-panel-content">
+        <div id="whoWeAreMenu" style="display: none">
+           <ul class="nested-submenu">
+            <li ><a href="philosophy.html" class="nested-submenu-title">Philosophy</a></li>
+             <li ><a href="philosophy.html">Passion At Work</a></li>
+            <li ><a href="philosophy.html">The Aventurine Way</a></li>
+            <li><a href="philosophy.html">Vision & Mission</a></li>
+             <li ><a href="leadership.html" class="nested-submenu-title">Leadership</a></li>
+             <li ><a href="leadership.html">About our Founder</a></li>
+             <li ><a href="leadership.html">Chairman's Message</a></li>
+                    <li ><a href="leadership.html">Leadership Team</a></li>
+               <li ><a href="showcase.html" class="nested-submenu-title">Showcase</a></li>
+                      <li ><a href="showcase.html">The Aventurine Journey</a></li>
+                             <!-- <li ><a href="showcase.html">Aventurine Museum</a></li> -->
+                                    <li ><a href="showcase.html">Awards & Honours</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div id="whatWeDoMenu" style="display: none">
+             <ul class="nested-submenu">
+              <li ><a href="residential.html" class="nested-submenu-title">Residential</a></li>
+            <li ><a href="residential.html">Bengaluru</a></li>
+              <li ><a href="commercial.html" class="nested-submenu-title">Commercial</a></li>
+                <li ><a href="commercial.html">Aventurine City Mall</a></li>
+                  <li ><a href="commercial.html">1 Aventurine</a></li>
+            <li ><a href="contracting.html" class="nested-submenu-title">Contracting</a></li>
+             <li ><a href="contracting.html">Business Services</a></li>
+             <li ><a href="contracting.html">Portfolio</a></li>
+             <li ><a href="contracting.html">Client Testimonial</a></li>
+            <li ><a href="manufacturing.html" class="nested-submenu-title">Manufacturing</a></li>
+                 <li ><a href="manufacturing.html" >AVENTURINE Interiors</a></li>
+                  <li ><a href="manufacturing.html" >Glazing and Metal Works</a></li>
+                   <li ><a href="manufacturing.html" >Concrete Products</a></li>
+                    <li ><a href="manufacturing.html" >AVENTURINE Restoplus</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Hero Section -->
+   <section class="hero-bg media-bg">
+        <h2>MEDIA CENTER</h2>
+   </section>
+   
+
+<!-- Media Centre Section -->
+    <section class="media-centre">
+        <div class="media-container">
+            <!-- Media Tabs -->
+            <div class="media-tabs" id="mediaTabs">
+                <button class="media-tab active" data-tab="press-releases" onclick="switchMediaTab('press-releases')">
+                    PRESS RELEASES
+                </button>
+               <button class="media-tab" data-tab="press-coverage" onclick="switchMediaTab('press-coverage')">
+                   NEWS COVERAGE
+                </button>
+                <button class="media-tab" data-tab="events" onclick="switchMediaTab('events')">
+                    EVENTS
+                </button>
+                <button class="media-tab" data-tab="gallery" onclick="switchMediaTab('gallery')">
+                    GALLERY
+                </button>
+            </div>
+
+            <!-- Press Releases Content -->
+            <div id="press-releases" class="media-content active">
+                <h2 class="press-title">PRESS RELEASES</h2>
+
+                <!-- Search Filters -->
+                <div class="search-filters">
+                    <div class="filter-group">
+                        <label for="year-select">Year</label>
+                        <select id="year-select" onchange="filterPressReleases()">
+                            <option value="">All Years</option>
+                            <option value="2025">2025</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="month-select">Month</label>
+                        <select id="month-select" onchange="filterPressReleases()">
+                            <option value="">Please select</option>
+                            <option value="01">January</option>
+                            <option value="02">February</option>
+                            <option value="03">March</option>
+                            <option value="04">April</option>
+                            <option value="05">May</option>
+                            <option value="06">June</option>
+                            <option value="07">July</option>
+                            <option value="08">August</option>
+                            <option value="09">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                    </div>
+
+                    <button class="search-btn" onclick="filterPressReleases()">Search</button>
+                </div>
+
+                <!-- Press Releases Table -->
+                <div class="press-releases-table">
+                    <div class="table-header">
+                        <div>Date</div>
+                        <div>Press Releases</div>
+                        <div></div>
+                    </div>
+
+                    <div id="press-releases-list">
+                        <div class="press-release-item" data-date="2025-10-17">
+                            <div class="press-date">17-OCTOBER-2025</div>
+                            <div class="press-title-text">SOBHA MAINTAINS GROWTH MOMENTUM IN Q2 FY26 WITH RECORD COLLECTIONS, PAT UP 178% YOY</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Q2 FY26 Performance Report')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="press-release-item" data-date="2025-07-25">
+                            <div class="press-date">25-JULY-2025</div>
+                            <div class="press-title-text">SOBHA LIMITED REPORTS STRONG Q1-FY26 PERFORMANCE; SALES CROSS RS 2,000 CR MARK, PAT UP 123% YOY</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Q1 FY26 Performance Report')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="press-release-item" data-date="2025-06-27">
+                            <div class="press-date">27-JUNE-2025</div>
+                            <div class="press-title-text">PRESS RELEASE - SOBHA LIMITED LAUNCHES SOBHA AURUM IN GREATER NOIDA</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Aurum Greater Noida Launch')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="press-release-item" data-date="2025-05-15">
+                            <div class="press-date">15-MAY-2025</div>
+                            <div class="press-title-text">SOBHA CELEBRATES SUCCESSFUL COMPLETION OF PHASE-1 WITH OUTSTANDING CUSTOMER SATISFACTION</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Phase-1 Completion Report')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="press-release-item" data-date="2024-12-20">
+                            <div class="press-date">20-DECEMBER-2024</div>
+                            <div class="press-title-text">SOBHA RANKED AMONG TOP REAL ESTATE DEVELOPERS IN INDIA - INDUSTRY RECOGNITION</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Industry Recognition 2024')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="press-release-item" data-date="2024-11-10">
+                            <div class="press-date">10-NOVEMBER-2024</div>
+                            <div class="press-title-text">SOBHA LAUNCHES SUSTAINABLE BUILDING INITIATIVE - LEADING ECO-FRIENDLY CONSTRUCTION</div>
+                            <button class="explore-link" onclick="openPdfModal('SOBHA Sustainable Building Initiative')">
+                                Explore <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="see-more-btn">See More</button>
+            </div>
+
+            <!-- Other Tabs Content -->
+            <div id="press-coverage" class="media-content">
+                <!-- <h2 class="press-title">PRESS COVERAGE</h2>
+                <p style="text-align: center; padding: 2rem; color: var(--color-text-secondary);">Press Coverage content coming soon...</p> -->
+                <h2 class="press-title">PRESS COVERAGE</h2>
+
+<!-- Top Filters -->
+<div class="search-filters">
+    <div class="filter-group">
+        <label>Year</label>
+        <select id="coverage-year">
+            <option value="">Please select</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label>Category</label>
+        <select id="coverage-category">
+            <option value="">Please select</option>
+            <option value="english">English</option>
+            <option value="vernacular">Vernacular</option>
+            <option value="features">Features</option>
+            <option value="online">Online</option>
+        </select>
+    </div>
+
+    <button class="search-btn" onclick="filterCoverage()">Search</button>
+</div>
+
+<!-- Sub Tabs -->
+<div class="coverage-tabs">
+    <button class="coverage-tab active" data-tab="english" onclick="switchCoverageTab('english')">ENGLISH</button>
+    <button class="coverage-tab" data-tab="vernacular" onclick="switchCoverageTab('vernacular')">VERNACULAR</button>
+    <button class="coverage-tab" data-tab="features" onclick="switchCoverageTab('features')">FEATURES</button>
+    <button class="coverage-tab" data-tab="online" onclick="switchCoverageTab('online')">ONLINE</button>
+</div>
+
+<!-- Coverage Content Wrapper -->
+<div id="coverage-content">
+    
+    <!-- ENGLISH -->
+    <div class="coverage-list active" id="english">
+        <div class="coverage-card" data-year="2025" data-category="english">
+            <img src="./Assets/Images/news.jpg" class="coverage-img" />
+            <div class="coverage-info">
+                <h3 class="coverage-title">Where prices are irrelevant</h3>
+                <p class="coverage-source"><i class="fas fa-book"></i> Times Property</p>
+                <p class="coverage-date"><i class="fas fa-calendar"></i> 5-October-2025</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- VERNACULAR -->
+    <div class="coverage-list" id="vernacular">
+        <p class="coming">No Vernacular content found.</p>
+    </div>
+
+    <!-- FEATURES -->
+    <div class="coverage-list" id="features">
+        <p class="coming">No Features available.</p>
+    </div>
+
+    <!-- ONLINE -->
+    <div class="coverage-list" id="online">
+        <p class="coming">No Online coverage yet.</p>
+    </div>
+
+</div>
+
+                
+            </div>
+
+
+            <!-- Events Tab -->
+            <div id="events" class="media-content">
+                <h2 class="press-title">UPCOMING EVENTS</h2>
+
+                <!-- Events Filter -->
+                <!-- <div class="events-filter">
+                    <button class="events-filter-btn active" onclick="filterEvents('all')">ALL EVENTS</button>
+                    <button class="events-filter-btn" onclick="filterEvents('launches')">LAUNCHES</button>
+                    <button class="events-filter-btn" onclick="filterEvents('webinars')">WEBINARS</button>
+                    <button class="events-filter-btn" onclick="filterEvents('tours')">SITE TOURS</button>
+                    <button class="events-filter-btn" onclick="filterEvents('seminars')">SEMINARS</button>
+                </div> -->
+                
+                <!-- Events List -->
+                <div class="events-list">
+                    <!-- Launches -->
+                    <div class="event-card" data-type="launches">
+                        <div class="event-date-badge">
+                            <div class="event-day">15</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge launches">LAUNCH</div>
+                            <h3 class="event-title">SOBHA Elysian Grand Launch</h3>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> Brigade Gateway, Bangalore</p>
+                            <p class="event-description">Experience the grand unveiling of SOBHA's latest ultra-luxury residential tower. Witness architectural excellence, premium lifestyle amenities, and exclusive investment opportunities.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 10:00 AM - 6:00 PM</span>
+                                <span><i class="fas fa-user"></i> Open for All</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('SOBHA Elysian Launch', '15-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+
+                    <!-- Webinars -->
+                    <div class="event-card" data-type="webinars">
+                        <div class="event-date-badge">
+                            <div class="event-day">18</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge webinars">WEBINAR</div>
+                            <h3 class="event-title">Real Estate Investment in 2025: Trends & Opportunities</h3>
+                            <p class="event-location"><i class="fas fa-globe"></i> Online Event</p>
+                            <p class="event-description">Join industry experts as they discuss market trends, investment strategies, tax benefits, and growth opportunities in the real estate sector for 2025. Live Q&A session included.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 3:00 PM - 4:30 PM (IST)</span>
+                                <span><i class="fas fa-user"></i> Investors & Homebuyers</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('Real Estate Investment Webinar', '18-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+
+                    <!-- Site Tours -->
+                    <div class="event-card" data-type="tours">
+                        <div class="event-date-badge">
+                            <div class="event-day">20</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge tours">SITE TOUR</div>
+                            <h3 class="event-title">SOBHA Construction Site Visit - Live Progress Tour</h3>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> SOBHA Aurum, Greater Noida</p>
+                            <p class="event-description">Visit the construction site and witness SOBHA's advanced construction techniques, quality standards, and project progress. Meet project engineers and get expert insights into the development.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 10:00 AM - 1:00 PM</span>
+                                <span><i class="fas fa-user"></i> Buyers & Investors</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('Site Tour - SOBHA Aurum', '20-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+
+                    <!-- Launches -->
+                    <div class="event-card" data-type="launches">
+                        <div class="event-date-badge">
+                            <div class="event-day">22</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge launches">LAUNCH</div>
+                            <h3 class="event-title">SOBHA Solis Pre-Launch - Exclusive Preview</h3>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> 5-Star Hotel, Hyderabad</p>
+                            <p class="event-description">Exclusive pre-launch event for SOBHA's upcoming luxury project. Limited seats available. Meet the developer, view master plans, and get early bird investment offers.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 6:00 PM - 8:30 PM</span>
+                                <span><i class="fas fa-user"></i> Invited Guests Only</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('SOBHA Solis Pre-Launch', '22-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+
+                    <!-- Seminars -->
+                    <div class="event-card" data-type="seminars">
+                        <div class="event-date-badge">
+                            <div class="event-day">26</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge seminars">SEMINAR</div>
+                            <h3 class="event-title">Financial Planning for Real Estate Investments</h3>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> SOBHA Sales Office, Chennai</p>
+                            <p class="event-description">Learn from financial consultants about home loans, tax benefits (80C, Section 24), and investment planning strategies. Understand GST implications and cost-effective investment options.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 11:00 AM - 1:00 PM</span>
+                                <span><i class="fas fa-user"></i> First-Time Buyers & Investors</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('Financial Planning Seminar', '26-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+
+                    <!-- Webinars -->
+                    <div class="event-card" data-type="webinars">
+                        <div class="event-date-badge">
+                            <div class="event-day">28</div>
+                            <div class="event-month">DEC</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-type-badge webinars">WEBINAR</div>
+                            <h3 class="event-title">Virtual 360° Tour - SOBHA Projects Across India</h3>
+                            <p class="event-location"><i class="fas fa-globe"></i> Online Event</p>
+                            <p class="event-description">Explore SOBHA's completed projects and ongoing developments through immersive 360° virtual tours. Perfect for investors who want to explore properties from home.</p>
+                            <div class="event-details">
+                                <span><i class="fas fa-clock"></i> 4:00 PM - 5:00 PM (IST)</span>
+                                <span><i class="fas fa-user"></i> All</span>
+                            </div>
+                            <button class="event-register-btn" onclick="registerEvent('Virtual 360° Tour', '28-DEC-2025')">REGISTER NOW</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Tab -->
+            <div id="gallery" class="media-content">
+                <h2 class="press-title">GALLERY</h2>
+                
+                <!-- Gallery Filter -->
+                <div class="gallery-filter">
+                    <button class="gallery-filter-btn active" onclick="filterGallery('all')">ALL</button>
+                    <button class="gallery-filter-btn" onclick="filterGallery('images')">IMAGES</button>
+                    <button class="gallery-filter-btn" onclick="filterGallery('videos')">VIDEOS</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Images -->
+                    <div class="gallery-item" data-type="images">
+                        <div class="gallery-item-image">
+                            <img src="./Assets/Images/image-2.jpg" alt="SOBHA Project 1">
+                            <div class="gallery-overlay">
+                                <button class="gallery-view-btn" onclick="openGalleryModal('./Assets/Images/image-2.jpg', 'SOBHA Luxury Living')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p class="gallery-title">Luxury Living Spaces</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="images">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=400&h=300&fit=crop" alt="SOBHA Project 2">
+                            <div class="gallery-overlay">
+                                <button class="gallery-view-btn" onclick="openGalleryModal('https://images.unsplash.com/photo-1449844908441-8829872d2607?w=1200&h=900&fit=crop', 'Modern Architecture')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p class="gallery-title">Modern Architecture</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="images">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="SOBHA Project 3">
+                            <div class="gallery-overlay">
+                                <button class="gallery-view-btn" onclick="openGalleryModal('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=900&fit=crop', 'Scenic Exterior')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p class="gallery-title">Scenic Exterior</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="images">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=300&fit=crop" alt="SOBHA Project 4">
+                            <div class="gallery-overlay">
+                                <button class="gallery-view-btn" onclick="openGalleryModal('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1200&h=900&fit=crop', 'Community Spaces')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p class="gallery-title">Community Spaces</p>
+                    </div>
+
+                    <!-- Videos -->
+                    <div class="gallery-item" data-type="videos">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=400&h=300&fit=crop" alt="Project Video 1">
+                            <div class="gallery-overlay video-overlay">
+                                <button class="gallery-play-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ', 'SOBHA Project Overview')">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <span class="video-badge">VIDEO</span>
+                        </div>
+                        <p class="gallery-title">Project Overview</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="videos">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop" alt="Project Video 2">
+                            <div class="gallery-overlay video-overlay">
+                                <button class="gallery-play-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ', 'Customer Testimonials')">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <span class="video-badge">VIDEO</span>
+                        </div>
+                        <p class="gallery-title">Customer Testimonials</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="videos">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=400&h=300&fit=crop" alt="Project Video 3">
+                            <div class="gallery-overlay video-overlay">
+                                <button class="gallery-play-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ', 'Construction Progress')">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <span class="video-badge">VIDEO</span>
+                        </div>
+                        <p class="gallery-title">Construction Progress</p>
+                    </div>
+
+                    <div class="gallery-item" data-type="videos">
+                        <div class="gallery-item-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Project Video 4">
+                            <div class="gallery-overlay video-overlay">
+                                <button class="gallery-play-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ', 'Amenities Showcase')">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <span class="video-badge">VIDEO</span>
+                        </div>
+                        <p class="gallery-title">Amenities Showcase</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Image Modal -->
+    <div class="gallery-modal" id="galleryModal">
+        <button class="gallery-close-modal-btn" onclick="closeGalleryModal()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="gallery-modal-content">
+            <img class="gallery-modal-image" id="galleryModalImage" src="" alt="Gallery Image">
+            <div class="gallery-modal-title" id="galleryModalTitle">Image Title</div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <button class="video-close-modal-btn" onclick="closeVideoModal()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="video-modal-content">
+            <iframe class="video-iframe" id="videoIframe" src="" allowfullscreen></iframe>
+        </div>
+    </div>
+        <!-- <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h3 class="pdf-modal-title" id="pdfTitle">Document Preview</h3>
+                <button class="pdf-close-btn" onclick="closePdfModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="pdf-modal-body">
+                <object class="pdf-preview" id="pdfPreview" data="https://www.w3.org/WAI/WCAG21/Techniques/pdf/img/table.pdf" type="application/pdf">
+                    <p>Your browser does not support PDFs. <a href="#">Download the PDF</a></p>
+                </object>
+            </div>
+        </div> -->
+    </div>
+
+   
+
+         <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- <p>Real Estate</p> -->
+        <div class="footer-content">
+          <div class="footer-section">
+             <img src="./Assets/Images/Aventurine-Homes.jpg" class="footer-logo"/>
+             <p>AVENTURINE HOMES</p>
+           <p class="footer-text">109 Brigade IVR Center,<br/> Nallurahallui Whitefield-560066</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="residential.html">Residential</a></li>
+               <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>OTHER LINKS</h4>
+            <ul>
+              <li><a href="sustainability.html">Sustainability</a></li>
+                 <li><a href="media-center.html">Media Centre</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <p><i class="fas fa-phone"></i> +91 7996069666</p>
+          <small>CIN Details: AVENTURINE HOMES LIMITED </small>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aventurine.homes/?rdid=iNeuZ7TsVq6SApmo" aria-label="Visit SOBHA Facebook page"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA YouTube channel"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA Twitter page"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/aventurinehomes_24/" aria-label="Visit SOBHA Instagram page"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Visit SOBHA LinkedIn page"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 <a href="https://www.manakanalytics.com/">Manak Analytics & Development.</a> All rights reserved</a></p>
+           
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="philosophy.js"></script>
+    <script src="journey-slider.js"></script>
+    <script src="according.js"></script>
+    <script src="media-center.js"></script>
+  </body>
+</html>
